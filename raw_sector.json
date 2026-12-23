@@ -1,0 +1,1 @@
+{"client_id": "https://raw.githubusercontent.com/hxuu/gh-oidc-probe-8a3bde91cc/main/raw_sector.json", "client_name": "probe-raw_sector", "redirect_uris": ["https://example.com/callback"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none", "sector_identifier_uri": "https://example.com/sector.json"}
