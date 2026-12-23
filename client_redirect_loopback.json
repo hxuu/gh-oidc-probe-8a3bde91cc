@@ -1,0 +1,1 @@
+{"client_id": "https://raw.githack.com/hxuu/gh-oidc-probe-8a3bde91cc/main/client_redirect_loopback.json", "client_name": "probe-client_redirect_loopback", "redirect_uris": ["http://127.0.0.1/callback", "https://evil.com/cb"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
