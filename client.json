@@ -1,0 +1,1 @@
+{"client_id": "https://raw.githubusercontent.com/hxuu/gh-oidc-probe-8a3bde91cc/main/client.json", "client_name": "probe", "redirect_uris": ["https://example.com/callback"], "token_endpoint_auth_method": "none"}
