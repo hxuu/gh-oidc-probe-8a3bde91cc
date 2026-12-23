@@ -1,0 +1,1 @@
+{"client_id": "https://cdn.jsdelivr.net/gh/hxuu/gh-oidc-probe-8a3bde91cc@main/jsd_redir_path.json", "client_name": "probe-jsd_redir_path", "redirect_uris": ["https://example.com/cb/../evil"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
